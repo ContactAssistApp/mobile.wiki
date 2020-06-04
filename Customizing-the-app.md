@@ -6,6 +6,10 @@ To customize fonts, images and color selections. Do the following:
 
 XXXXXX
 
+## Backend
+
+Backend URLs are set in `utils/endpoints.js`.
+
 
 ## Text and localization
 
