@@ -3,8 +3,8 @@ This document goes to the standard way to customize CovidSafe.
 ## Visuals
 
 To customize fonts, images and color selections. Do the following:
-1. To change color palette: https://github.com/covidsafe/App-iOS/blob/master/assets/colors.js
-2. To change the logo within the app: https://github.com/covidsafe/App-iOS/blob/master/assets/home/logo.png
+1. To change color palette: [assets/colors.js](https://github.com/covidsafe/App-iOS/blob/master/assets/colors.js)
+2. To change the logo within the app: [assets/home/logo](https://github.com/covidsafe/App-iOS/blob/master/assets/home/logo.png)
 3. To change splash screen: 
    - on iOS: https://github.com/covidsafe/App-iOS/tree/master/ios/covidsafe/Images.xcassets
 4. To change the app icon:
