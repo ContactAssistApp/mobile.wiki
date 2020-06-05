@@ -6,7 +6,7 @@ CoviSafe currently deals with the following set of scenarios.
 - Interview preparation for manual contact tracing
 - Location-aware messages
 
-_XXXX youtube demo_
+**Demo:** https://www.youtube.com/watch?v=zX23s2s0bB8
 
 # Interview Prep
 
